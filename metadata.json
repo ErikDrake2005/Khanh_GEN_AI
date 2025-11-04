@@ -1,0 +1,8 @@
+{
+  "name": "Khanh AI",
+  "description": "Một trợ lý AI thân thiện, nói tiếng Việt tự nhiên, tích hợp chat, giọng nói, TTS và tìm kiếm địa điểm thông minh.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
